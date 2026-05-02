@@ -1,0 +1,18 @@
+[project]
+name = "rurunabi-backend"
+version = "0.1.0"
+description = "Backend for Rurunabi"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "copilotkit",
+    "langgraph",
+    "langchain",
+    "langchain-openai",
+    "ag_ui_langgraph",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

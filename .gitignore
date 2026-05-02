@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+runtime/node_modules/
+
+# Build outputs
+dist/
+runtime/.next/
+src-tauri/target/
+src-tauri/gen/
+
+# Local environment
+.env
+.env.*
+!.env.example
+runtime/.env
+runtime/.env.*
+backend/.venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# TypeScript / tooling caches
+*.tsbuildinfo
+.vite/
+.turbo/
+.next/
+
+# Tauri / OS / editor noise
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local assistant/tool state
+.claude/
+.codex
+.agents/
